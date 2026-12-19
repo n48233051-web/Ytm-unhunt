@@ -1,0 +1,6 @@
+{
+  "name": "KPK — Kernel Pain Killer",
+  "description": "Kernel-level Android file manager powered by KOPAM permissions, 1000+ command runner, systemless KPM/module executor, and Linux hex/code editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
